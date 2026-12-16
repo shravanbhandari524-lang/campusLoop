@@ -1,14 +1,18 @@
+using CampusLoop.Models;
 using Microsoft.AspNetCore.Mvc;
 
 namespace CampusLoop.Controllers;
 
-[ApiController]
 [Route("course")]
-public class CourseController : ControllerBase
+public class CourseController : Controller
 {
     [HttpGet("hello")]
-    public IActionResult Hello()
+    public IActionResult Index()
     {
-        return Ok("Hello Course");
+        var courses = new List<Course> {
+             new() { Cid = 101, Cname = "shravan," },
+         new() { Cid = 102, Cname = "shravan," } };
+        return View(courses);
     }
+
 }

@@ -27,3 +27,5 @@
 /home/linuxlite/Desktop/campusloop/CampusLoop/obj/Debug/net10.0/CampusLoop.pdb
 /home/linuxlite/Desktop/campusloop/CampusLoop/obj/Debug/net10.0/CampusLoop.genruntimeconfig.cache
 /home/linuxlite/Desktop/campusloop/CampusLoop/obj/Debug/net10.0/ref/CampusLoop.dll
+/home/linuxlite/Desktop/campusloop/CampusLoop/obj/Debug/net10.0/CampusLoop.RazorAssemblyInfo.cache
+/home/linuxlite/Desktop/campusloop/CampusLoop/obj/Debug/net10.0/CampusLoop.RazorAssemblyInfo.cs

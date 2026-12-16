@@ -1,0 +1,20 @@
+@model List<CampusLoop.Models.Course>
+
+<h2>Product List</h2>
+
+<table border="1" cellpadding="8">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Price</th>
+    </tr>
+
+    @foreach (var p in Model)
+    {
+        <tr>
+            <td>@p.Cid</td>
+            <td>@p.Cname</td>
+           
+        </tr>
+    }
+</table>
