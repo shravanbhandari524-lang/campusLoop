@@ -1,0 +1,5 @@
+bin/
+obj/
+.env
+secrets.json
+appsettings.*.local.json

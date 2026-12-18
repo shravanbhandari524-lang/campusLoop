@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CampusLoop")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+07b216715c368a337b21fd20cfcea2e12692cf86")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ef1d688f99d7987d555acd5d5b86e7a8c168f41b")]
 [assembly: System.Reflection.AssemblyProductAttribute("CampusLoop")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CampusLoop")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
