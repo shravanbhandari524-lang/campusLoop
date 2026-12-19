@@ -10,10 +10,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("9bc207e7-93c4-4f22-954c-3ecfaf8261a7")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("CampusLoop")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ef1d688f99d7987d555acd5d5b86e7a8c168f41b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cf573e304ff572b566898238f8910362b112693f")]
 [assembly: System.Reflection.AssemblyProductAttribute("CampusLoop")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CampusLoop")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

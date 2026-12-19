@@ -1,8 +1,15 @@
 {
   "version": 2,
-  "dgSpecHash": "FEycpd6ddcA=",
+  "dgSpecHash": "x3AQMblMeyQ=",
   "success": true,
   "projectFilePath": "/home/linuxlite/Desktop/campusloop/CampusLoop/CampusLoop.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "/home/linuxlite/.nuget/packages/microsoft.entityframeworkcore/10.0.15/microsoft.entityframeworkcore.10.0.15.nupkg.sha512",
+    "/home/linuxlite/.nuget/packages/microsoft.entityframeworkcore.abstractions/10.0.15/microsoft.entityframeworkcore.abstractions.10.0.15.nupkg.sha512",
+    "/home/linuxlite/.nuget/packages/microsoft.entityframeworkcore.analyzers/10.0.15/microsoft.entityframeworkcore.analyzers.10.0.15.nupkg.sha512",
+    "/home/linuxlite/.nuget/packages/microsoft.entityframeworkcore.relational/10.0.15/microsoft.entityframeworkcore.relational.10.0.15.nupkg.sha512",
+    "/home/linuxlite/.nuget/packages/npgsql/10.0.4/npgsql.10.0.4.nupkg.sha512",
+    "/home/linuxlite/.nuget/packages/npgsql.entityframeworkcore.postgresql/10.0.4/npgsql.entityframeworkcore.postgresql.10.0.4.nupkg.sha512"
+  ],
   "logs": []
 }

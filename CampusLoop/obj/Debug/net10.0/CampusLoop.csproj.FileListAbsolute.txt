@@ -6,6 +6,12 @@
 /home/linuxlite/Desktop/campusloop/CampusLoop/bin/Debug/net10.0/CampusLoop.runtimeconfig.json
 /home/linuxlite/Desktop/campusloop/CampusLoop/bin/Debug/net10.0/CampusLoop.dll
 /home/linuxlite/Desktop/campusloop/CampusLoop/bin/Debug/net10.0/CampusLoop.pdb
+/home/linuxlite/Desktop/campusloop/CampusLoop/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.dll
+/home/linuxlite/Desktop/campusloop/CampusLoop/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/home/linuxlite/Desktop/campusloop/CampusLoop/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Relational.dll
+/home/linuxlite/Desktop/campusloop/CampusLoop/bin/Debug/net10.0/Npgsql.dll
+/home/linuxlite/Desktop/campusloop/CampusLoop/bin/Debug/net10.0/Npgsql.EntityFrameworkCore.PostgreSQL.dll
+/home/linuxlite/Desktop/campusloop/CampusLoop/obj/Debug/net10.0/CampusLoop.csproj.AssemblyReference.cache
 /home/linuxlite/Desktop/campusloop/CampusLoop/obj/Debug/net10.0/rpswa.dswa.cache.json
 /home/linuxlite/Desktop/campusloop/CampusLoop/obj/Debug/net10.0/CampusLoop.GeneratedMSBuildEditorConfig.editorconfig
 /home/linuxlite/Desktop/campusloop/CampusLoop/obj/Debug/net10.0/CampusLoop.AssemblyInfoInputs.cache
@@ -22,10 +28,9 @@
 /home/linuxlite/Desktop/campusloop/CampusLoop/obj/Debug/net10.0/staticwebassets.development.json
 /home/linuxlite/Desktop/campusloop/CampusLoop/obj/Debug/net10.0/staticwebassets.build.endpoints.json
 /home/linuxlite/Desktop/campusloop/CampusLoop/obj/Debug/net10.0/swae.build.ex.cache
+/home/linuxlite/Desktop/campusloop/CampusLoop/obj/Debug/net10.0/CampusLoop.csproj.Up2Date
 /home/linuxlite/Desktop/campusloop/CampusLoop/obj/Debug/net10.0/CampusLoop.dll
 /home/linuxlite/Desktop/campusloop/CampusLoop/obj/Debug/net10.0/refint/CampusLoop.dll
 /home/linuxlite/Desktop/campusloop/CampusLoop/obj/Debug/net10.0/CampusLoop.pdb
 /home/linuxlite/Desktop/campusloop/CampusLoop/obj/Debug/net10.0/CampusLoop.genruntimeconfig.cache
 /home/linuxlite/Desktop/campusloop/CampusLoop/obj/Debug/net10.0/ref/CampusLoop.dll
-/home/linuxlite/Desktop/campusloop/CampusLoop/obj/Debug/net10.0/CampusLoop.RazorAssemblyInfo.cache
-/home/linuxlite/Desktop/campusloop/CampusLoop/obj/Debug/net10.0/CampusLoop.RazorAssemblyInfo.cs
